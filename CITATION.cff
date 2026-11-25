@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Data and code for: Insuring automation risk: Reskilling incentives, correlated displacement, and the price of aggregate cover"
+type: software
+authors:
+  - family-names: Aslan
+    given-names: Ilker
+    orcid: "https://orcid.org/0000-0001-9241-9420"
+    affiliation: "Kalaidos University of Applied Sciences"
+license: MIT
+repository-code: "https://github.com/ilkeraslan/insuring-automation-risk"
+keywords:
+  - automation
+  - wage insurance
+  - moral hazard
+  - self-protection
+  - prudence
+  - index insurance
+  - adverse selection
+  - aggregate risk
+preferred-citation:
+  type: report
+  title: "Insuring automation risk: Reskilling incentives, correlated displacement, and the price of aggregate cover"
+  authors:
+    - family-names: Aslan
+      given-names: Ilker
+      orcid: "https://orcid.org/0000-0001-9241-9420"
+      affiliation: "Kalaidos University of Applied Sciences"
+  institution:
+    name: "Kalaidos University of Applied Sciences"
+  year: 2026
+  month: 11
+  url: "https://ilkeraslan.github.io/papers/insuring-automation-risk.html"
